@@ -1,0 +1,3 @@
+Welcome to the ispc_au12 wiki!
+cabe destacar que la comunicacion tomo su tiempo, ya que al menos yo, no estaba acostumbrado a esta forma de trabajo, pero vale aclarar que fue muy respetuosa y de forma colaborativa entre los integrantes del scrum. Para los proximos trabajos la comunicacion sera mas fluida y coordinaremos mejor nuestros tiempo para de esta manera cumplimentar todo sin contratiempos ni apuros, como plan de accion en mira a futuro, se programaran reuniones a los fines de distribuir el trabajo de mejor forma y asi sea mas equitativo para los integrantes del scrum.
+considero que por ser la primera vez que trabajamos de esta manera y la poca organizacion de todos (ALUMNOS, ISPC) no estuvo mal.
