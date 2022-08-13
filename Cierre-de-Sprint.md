@@ -1,0 +1,3 @@
+Puntos Positivos: Comunicación respetuosa, con una buena disposición y empatía a la hora de enfrentar actividades.
+En función a la experiencia vivida podemos mejorar el tiempo de acción y resolución de cada proyecto para así sacar el mejor "tiempo, beneficio y potencial" de cada integrante.
+Podemos concluir este primer cuatrimestre con un plan de acción en el cual sea mas asertivo en relaciona al tiempo individual, disponer de una lista de actividades con objetivos específicos para cada individuo a fin de ser mas productivos en este camino del "Saber".    
